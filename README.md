@@ -1,9 +1,8 @@
 ## Welcome on my Github page !
 
-I'm Loxywood, computer science student in 3rd year based in France.
-Once I’ve finished my bachelor’s degree, I plan to go on to do a master’s degree
-
-I'm interested in Computer graphics and C programming. 
+-I'm Loxywood, computer science student in 3rd year based in France.
+-Once I’ve finished my bachelor’s degree, I plan to go on to do a master’s degree
+-I'm interested in Computer graphics and C programming. 
 
 Feel free to check on my recent shcool projects.
 
