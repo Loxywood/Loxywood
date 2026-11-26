@@ -1,5 +1,6 @@
 ## Welcome on my Github page !
 
+I'm Loxywood, computer science student in 3rd year based in France. 
 
 <!--
 **Loxywood/Loxywood** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
